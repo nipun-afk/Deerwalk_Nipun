@@ -12,3 +12,5 @@ export let R = 10;
 export function Simple_Intrest(){
     return (P*T*R)/100
 }
+
+console.log("Hello Nipun")
