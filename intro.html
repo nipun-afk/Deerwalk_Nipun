@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        <h1 id="head">Event Handling</h1><br>
+        Name:<input type="text" id="name" placeholder="Enter Your name"/><br>
+        Email :<input type="text" id="gmail" placeholder="Enter Your mail"/><br>
+        Address:<input type="text" id="address" placeholder="Enter Your adress"/><br>
+        Contact:<input type="text" id="contact" placeholder="Enter Your contact"/><br>
+        <button onclick="greeting()">Submit</button>
+        <p id="message">User Details</p>
+        <script>
+            function greeting(){
+                let name = document.getElementById("name").value;
+                let gmail= document.getElementById("gmail").value;
+                let address= document.getElementById("address").value;
+                let contact= document.getElementById("contact").value;
+                document.getElementById("message").innerHTML = 
+                "Name: " + name + "<br>" +
+                "Email: " + gmail + "<br>" +
+                "Address: " + address + "<br>" +
+                "Contact: " + contact;
+            }
+        </script>
+    </body>
+</html>
+
